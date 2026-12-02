@@ -379,9 +379,24 @@ textarea:focus {
 
 .islands {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(6, 1fr);
   gap: 0.75rem;
   margin-top: 0.75rem;
+}
+
+.islands .island {
+  grid-column: span 2;
+}
+
+/* Wide screens: 3+2, with the last two boxes centred on the second row. */
+@media (min-width: 701px) {
+  .islands .island:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+
+  .islands .island:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
 }
 
 .island {
@@ -615,6 +630,10 @@ input[type="text"].line-input:focus {
   .islands,
   .word-choices {
     grid-template-columns: 1fr;
+  }
+
+  .islands .island {
+    grid-column: auto;
   }
 
   .sample-poem {

@@ -41,7 +41,7 @@
       thinkChoose: "",
       thinkOf: "",
       thinkSenses: "",
-      islands: { people: "", places: "", scenes: "", feelings: "" },
+      islands: { people: "", places: "", scenes: "", feelings: "", actions: "" },
       target: "",
       lines: [],
       practice: "",
@@ -119,6 +119,7 @@
     document.getElementById("island-places").value = state.islands.places;
     document.getElementById("island-scenes").value = state.islands.scenes;
     document.getElementById("island-feelings").value = state.islands.feelings;
+    document.getElementById("island-actions").value = state.islands.actions;
     document.getElementById("prompt-word").value = state.prompts.word;
     document.getElementById("prompt-see").value = state.prompts.see;
     document.getElementById("prompt-think").value = state.prompts.think;
@@ -309,6 +310,7 @@
   bindText("island-places", function (v) { state.islands.places = v; });
   bindText("island-scenes", function (v) { state.islands.scenes = v; });
   bindText("island-feelings", function (v) { state.islands.feelings = v; });
+  bindText("island-actions", function (v) { state.islands.actions = v; });
   bindText("prompt-word", function (v) { state.prompts.word = v; });
   bindText("prompt-see", function (v) { state.prompts.see = v; });
   bindText("prompt-think", function (v) { state.prompts.think = v; });
