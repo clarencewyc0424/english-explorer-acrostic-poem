@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>English Explorer acrostic — practice page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <p class="kicker">China Holiness College　中聖書院</p>
+    <h1>English Explorer</h1>
+    <p class="meta">Information Day　5 December 2026</p>
+    <p class="meta">Room 204　1:45–2:30　　Teachers: WYC, WTN</p>
+  </header>
+
+  <div class="step-nav" id="step-nav">
+    <nav class="step-nav-links" aria-label="Page sections">
+      <a href="#learn"><span class="step-num">1.</span> <span class="step-en">Learn</span><span class="step-zh">認識</span></a>
+      <a href="#collect"><span class="step-num">2.</span> <span class="step-en">Collect</span><span class="step-zh">收集</span></a>
+      <a href="#choose"><span class="step-num">3.</span> <span class="step-en">Choose</span><span class="step-zh">選詞</span></a>
+      <a href="#think"><span class="step-num">4.</span> <span class="step-en">Think</span><span class="step-zh">構思</span></a>
+      <a href="#plan"><span class="step-num">5.</span> <span class="step-en">Plan</span><span class="step-zh">計劃</span></a>
+      <a href="#write"><span class="step-num">6.</span> <span class="step-en">Write</span><span class="step-zh">書寫</span></a>
+    </nav>
+    <button type="button" class="btn btn-clear btn-clear-nav" id="btn-clear-top" data-open-clear>
+      Clear this iPad　<span class="zh-keep">清除這部 iPad</span>
+    </button>
+  </div>
+
+  <main id="main">
+    <section id="learn" class="card">
+      <h2>What is an acrostic poem?　<span class="zh-keep">什麼是藏頭詩？</span></h2>
+      <p>An acrostic poem is a short poem.</p>
+      <ul class="plain">
+        <li>The first letter of each line spells a word.</li>
+        <li>That word is the topic of the poem.</li>
+        <li>Each line says something about that word.</li>
+      </ul>
+      <p class="zh">（藏頭詩：每行的第一個字母串成主題詞，每一行都描述這個詞。）</p>
+
+      <figure class="hope-example" id="hope-example">
+        <figcaption class="example-label">An example — this only shows the form　形式示範</figcaption>
+        <div class="sample-poem" data-mode="">
+          <p class="sample-line"><span class="spine">H</span>earts stay open and kind,</p>
+          <p class="sample-line"><span class="spine">O</span>pportunities help us grow,</p>
+          <p class="sample-line"><span class="spine">P</span>atient when the work is hard,</p>
+          <p class="sample-line"><span class="spine">E</span>very day we can try again.</p>
+        </div>
+        <p>The first letters spell H-O-P-E. Each line talks about hope.</p>
+        <p class="caption">This example only shows how an acrostic poem looks. You will write your own lines.　這個例子只是示範形式，不是標準答案，請寫你自己的句子。</p>
+      </figure>
+
+      <h3>How to find the hidden word　<span class="zh-keep">如何找出藏着的詞</span></h3>
+      <p>Try this with the HOPE example above.　請用上面的 HOPE 例子試一試。</p>
+      <div class="method-actions">
+        <button type="button" class="btn" id="btn-read-across" aria-pressed="false">Read across　橫讀</button>
+        <button type="button" class="btn" id="btn-read-down" aria-pressed="false">Read down　直讀</button>
+        <button type="button" class="btn btn-quiet" id="btn-read-clear">Clear highlight　清除提示</button>
+      </div>
+      <ul class="plain method-list">
+        <li>Read across (left to right) to describe the topic.　橫讀：每行描寫這個詞。</li>
+        <li>Read down the first letter of each line to see the hidden word. That column is the spine.　直讀：每行第一個字母串成主題詞（像一條脊骨）。</li>
+        <li>Every line must start with the matching letter from the spine.　每一行都要用對應的字母開頭。</li>
+        <li>You do not need hard words. You do not need to rhyme. A starting word you already know is enough.　不必用艱深詞，不必押韻；用已認識的起始詞即可。</li>
+      </ul>
+
+      <div class="subbox">
+        <h3>Have a think — no marks　<span class="zh-keep">想一想（不算分）</span></h3>
+        <label class="field">
+          <span>What word do the first letters spell?</span>
+          <input type="text" id="prompt-word" maxlength="40" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="field">
+          <span>I see…</span>
+          <input type="text" id="prompt-see" maxlength="120" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>I think…</span>
+          <input type="text" id="prompt-think" maxlength="120" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>I wonder…</span>
+          <input type="text" id="prompt-wonder" maxlength="120" autocomplete="off">
+        </label>
+      </div>
+    </section>
+
+    <section id="collect" class="card">
+      <h2>Collect words from the four islands　<span class="zh-keep">到四個島收集詞語</span></h2>
+      <p>Walk to the four islands on the walls. Use the word cards.</p>
+      <p>The front of each card is in English. The back has a Chinese explanation.</p>
+      <p>Shared iPads are only for looking up words. Please still walk to the islands.</p>
+      <p class="zh">請走到牆上的四個島，使用字卡。共用 iPad 只供查詞，不能代替字卡。</p>
+      <p>Type the words you collected in the boxes below.　把你收集到的詞寫在下面。</p>
+
+      <div class="islands">
+        <label class="island">
+          <span>People　人物</span>
+          <textarea id="island-people" rows="5" maxlength="500" autocomplete="off" placeholder="Type words you collected."></textarea>
+        </label>
+        <label class="island">
+          <span>Places　地方</span>
+          <textarea id="island-places" rows="5" maxlength="500" autocomplete="off" placeholder="Type words you collected."></textarea>
+        </label>
+        <label class="island">
+          <span>Scenes　情景</span>
+          <textarea id="island-scenes" rows="5" maxlength="500" autocomplete="off" placeholder="Type words you collected."></textarea>
+        </label>
+        <label class="island">
+          <span>Feelings　感受</span>
+          <textarea id="island-feelings" rows="5" maxlength="500" autocomplete="off" placeholder="Type words you collected."></textarea>
+        </label>
+      </div>
+    </section>
+
+    <section id="choose" class="card">
+      <h2>Choose your word　<span class="zh-keep">選擇你的主題詞</span></h2>
+      <p>Tap one official word, or another short word. You may change your mind.　請點選一個詞。可以改選。</p>
+      <div class="word-choices" role="group" aria-label="Theme words">
+        <button type="button" class="word-btn" data-word="CHC" aria-pressed="false">CHC</button>
+        <button type="button" class="word-btn" data-word="HOPE" aria-pressed="false">HOPE</button>
+        <button type="button" class="word-btn" data-word="KIND" aria-pressed="false">KIND</button>
+        <button type="button" class="word-btn" data-word="DREAM" aria-pressed="false">DREAM</button>
+        <button type="button" class="word-btn" data-word="SCHOOL" aria-pressed="false">SCHOOL</button>
+        <button type="button" class="word-btn" data-word="CUSTOM" aria-pressed="false">another short word<br><span class="word-btn-sub">另一個短詞</span></button>
+      </div>
+
+      <div id="custom-word-wrap" class="subbox custom-word-wrap" hidden>
+        <p>Ask a teacher first. Type a short word with 3, 4 or 5 letters only.　只限 3–5 個字母，並先問老師。</p>
+        <label class="field">
+          <span>My short word</span>
+          <input type="text" id="custom-word" maxlength="5" autocomplete="off" spellcheck="false" autocapitalize="characters" aria-describedby="custom-word-msg">
+        </label>
+        <p id="custom-word-msg" class="hint" role="status"></p>
+      </div>
+
+      <p class="tip">Tip: A shorter word (CHC, HOPE, or KIND) is a good choice if you want an easier start.　較短的詞比較容易寫。</p>
+      <p id="chosen-word-status" class="chosen-status" role="status"></p>
+    </section>
+
+    <section id="think" class="card">
+      <h2>Think first　<span class="zh-keep">先想一想</span></h2>
+      <p>Complete these steps before you plan your lines.　先完成這些步驟，再計劃詩句。</p>
+      <label class="field think-field">
+        <span>I choose <span class="zh">我選擇</span></span>
+        <input type="text" id="think-choose" maxlength="40" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field think-field">
+        <span>I think of <span class="zh">我想到</span></span>
+        <input type="text" id="think-of" maxlength="160" autocomplete="off">
+      </label>
+      <label class="field think-field">
+        <span>I see, I hear, I feel <span class="zh">我看見／我聽見／我感覺</span></span>
+        <input type="text" id="think-senses" maxlength="160" autocomplete="off">
+      </label>
+      <p class="hint">You may write short English. You may also draw a little on paper.　可以寫短英文，也可以在紙上畫一畫。</p>
+
+      <div class="targets" id="targets">
+        <h3>Try a target (optional)　<span class="zh-keep">可選目標</span></h3>
+        <p>Try your best. Teachers will look at the poem you have actually finished, not at a label given before you start.　老師會按你實際完成的作品給印，不是先貼標籤。</p>
+        <p>You may tick the target you are trying. This is only to help you. This page will not give stamps, and it will not lock a level.　可選目標只作提示，本頁不會蓋印，也不會鎖定級別。</p>
+
+        <div class="target-choices" role="group" aria-label="Optional targets">
+          <button type="button" class="target-btn" data-target="1" aria-pressed="false">
+            <strong>Target 1</strong>
+            <span>One line for each letter, using words or short phrases. A shorter word such as CHC, HOPE, or KIND is fine. You may use words from the island cards.</span>
+          </button>
+          <button type="button" class="target-btn" data-target="2" aria-pressed="false">
+            <strong>Target 2</strong>
+            <span>Complete sentences that form one clear idea.</span>
+          </button>
+          <button type="button" class="target-btn" data-target="3" aria-pressed="false">
+            <strong>Target 3</strong>
+            <span>Complete sentences, and also one of these: rhyme, a short complete story, or richer words you collected from the islands.</span>
+          </button>
+        </div>
+        <p class="hint">Tap the same target again if you want to clear the tick.　再點一次即可取消勾選。</p>
+        <p id="target-support" class="support-note" hidden></p>
+
+        <div class="stamp-rules">
+          <h3>About the taster stamps　<span class="zh-keep">關於體驗印</span></h3>
+          <p>At the end of this taster, teachers will give 1, 2 or 3 taster stamps（體驗印） for the target you have actually reached and done well. Teachers stamp after they see your finished work.</p>
+          <p>These taster stamps (and any taster gift) are only for this lesson in this classroom. They are not the 3/F mini stamps（迷你小印） or combination stamps（組合印）, and they cannot be used to redeem a snack or a drink.　這些體驗印只限本課室，不是 3 樓迷你小印或組合印，不能換零食或飲品。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" class="card">
+      <h2>Plan your poem (practice only)　<span class="zh-keep">計劃你的詩（只供練習）</span></h2>
+      <p class="practice-flag">This box is only for practice. Do not use this page as the final poem.　這格只供構思，不是終稿。</p>
+
+      <p id="plan-status" class="hint" role="status">Choose a word above first. The lines will appear here.　請先在上面選擇主題詞，詩行會顯示在這裏。</p>
+
+      <div id="poem-grid" class="poem-grid" hidden></div>
+      <p id="spine-tip" class="hint" hidden>Start the first word straight after the big letter. Do not leave a space, so it does not look like “H earts”.　第一個大字母後面不要空格，避免看起來像 “H earts”。</p>
+
+      <div class="tips">
+        <h3>Tips</h3>
+        <ol>
+          <li>Use your senses. What do you see, hear, or feel when you think of your word?</li>
+          <li>Keep it simple. Short, clear lines are perfect. Everyday words are welcome.</li>
+          <li>Read it aloud. Say your poem quietly to yourself. Does it sound smooth?</li>
+          <li>Enjoy it! This poem is yours. Be proud of your ideas.</li>
+        </ol>
+        <h3>Starters</h3>
+        <ul class="plain">
+          <li>… is important to me.</li>
+          <li>… makes me feel happy / safe / proud.</li>
+          <li>… helps us learn.</li>
+          <li>I see / I hear / I feel …</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="btn-copy-draft">Copy my draft　複製我的草稿</button>
+        <p id="copy-status" class="hint" role="status"></p>
+      </div>
+
+      <div class="chc-example-block">
+        <h3>Need another example?　<span class="zh-keep">需要另一個例子嗎？</span></h3>
+        <p>This is optional. Ask only if you want help.　這是可選的。需要時才打開。</p>
+        <button type="button" class="btn" id="btn-need-example">I need an example　我需要例子</button>
+
+        <div id="chc-brainstorm" class="subbox" hidden>
+          <p>CHC stands for China Holiness College（中聖書院）, our school.</p>
+          <p class="practice-flag">First share your ideas, then write.　先分享想法，再寫句子。</p>
+          <label class="field">
+            <span>What is our school like?</span>
+            <textarea id="chc-like" rows="3" maxlength="300" autocomplete="off"></textarea>
+          </label>
+          <label class="field">
+            <span>What do we do here?</span>
+            <textarea id="chc-do" rows="3" maxlength="300" autocomplete="off"></textarea>
+          </label>
+          <label class="field">
+            <span>How do we feel?</span>
+            <textarea id="chc-feel" rows="3" maxlength="300" autocomplete="off"></textarea>
+          </label>
+          <button type="button" class="btn" id="btn-show-chc-sample">Show one possible example　顯示一個可能的例子</button>
+        </div>
+
+        <figure id="chc-sample" class="hope-example" hidden>
+          <figcaption class="example-label">One possible example — not required text　這只是一個可能的例子，不是必須抄寫的句子。</figcaption>
+          <div class="sample-poem">
+            <p class="sample-line"><span class="spine">C</span>aring teachers welcome us,</p>
+            <p class="sample-line"><span class="spine">H</span>appy voices fill the room,</p>
+            <p class="sample-line"><span class="spine">C</span>ourage helps us try new things.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="write" class="card">
+      <h2>Practice your finished poem　<span class="zh-keep">練習寫完整的詩</span></h2>
+      <p class="practice-flag">This box is only for practice. This page is not the official postcard.　這格只供練習，這頁不是官方明信片。</p>
+      <label class="field">
+        <span>Practice box　練習格</span>
+        <textarea id="practice-box" rows="8" maxlength="2000" autocomplete="off" placeholder="Practice your finished poem here. This is not the official postcard."></textarea>
+      </label>
+
+      <h3>Write your finished poem on the official postcard　<span class="zh-keep">把完成的詩寫在官方明信片上</span></h3>
+      <p>When you are happy with your practice, copy your finished poem onto the official China Holiness College postcard.</p>
+      <ul class="plain postcard-rules">
+        <li>Write your finished poem on the blank writing side of the official postcard (the side without the colourful picture), under the heading already on that side: “Seeing is believing…”.　把完成的詩寫在官方明信片沒有彩色圖畫的空白書寫面，寫在該面已有的標題 “Seeing is believing…” 下面。</li>
+        <li>Keep the colourful picture / combination-stamp side clean. Do not write on the picture side.　請保持彩色圖畫／蓋印那一面清潔，不要寫在有圖畫的那一面。</li>
+        <li>Do not write the poem on a fan.　請不要把詩寫在扇上。</li>
+        <li>The paper and iPad boxes are only for practice. This page is not the official postcard.　紙本練習格和這頁只供練習，不能代替官方明信片。</li>
+        <li>Teachers will not write on your postcard.　老師不會在明信片上書寫。</li>
+        <li>Use a pencil or a pen, and write neatly.　請用鉛筆或原子筆，字體端正。</li>
+      </ul>
+
+      <div class="subbox">
+        <h3>If you finish early　<span class="zh-keep">如果提早完成</span></h3>
+        <p>You may add a small heart or star on the writing side, or read the poem quietly to a partner.</p>
+        <p>Still do not write on the picture side or on a fan.</p>
+        <p class="zh">可以在書寫面加一個小心心或星星，或輕輕讀給同伴聽。仍然不要寫在有圖畫的那一面，也不要寫在扇上。</p>
+      </div>
+    </section>
+
+    <div class="clear-panel">
+      <button type="button" class="btn btn-clear" id="btn-clear" data-open-clear>Clear this iPad　<span class="zh-keep">清除這部 iPad</span></button>
+      <p class="hint">This clears the word, notes, and drafts saved on this device only.　只清除本機上的選擇、筆記和草稿。</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>China Holiness College English Department. Practice page for Information Day, 5 December 2026. It does not replace the paper worksheet or the official postcard. Choices and drafts stay only in this browser.</p>
+    <p class="zh">中聖書院英文科。2026 年 12 月 5 日資訊日練習頁。不能代替紙本工作紙或官方明信片。選擇與草稿只留在本瀏覽器。</p>
+  </footer>
+
+  <div id="clear-dialog" class="dialog" hidden>
+    <div class="dialog-card" role="dialog" aria-modal="true" aria-labelledby="clear-title">
+      <h2 id="clear-title">Clear this iPad?　<span class="zh-keep">清除這部 iPad？</span></h2>
+      <p>This will wipe the word you chose, island notes, thinking steps, draft lines, and practice text on this iPad. You cannot undo this.</p>
+      <p class="zh">這會清除這部 iPad 上的選詞、島嶼筆記、構思、草稿和練習文字。清除後不能還原。</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-clear" id="btn-clear-confirm">Yes, clear　確定清除</button>
+        <button type="button" class="btn" id="btn-clear-cancel">No, keep my work　保留</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
